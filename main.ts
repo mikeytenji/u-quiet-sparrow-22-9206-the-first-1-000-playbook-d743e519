@@ -14,7 +14,7 @@ function isCleanText(text: string): boolean {
   }
   for (const ch of text) {
     const n = ch.codePointAt(0) as number;
-    if ((n < 32 && n !== 10) || n === 127) {
+    if (n < 32 || n === 127) {
       return false;
     }
   }
